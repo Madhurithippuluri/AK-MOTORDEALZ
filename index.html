@@ -1,13 +1,12 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <meta name="description" content="AK MOTORDEALZ buys old cars, accident cars and life-expired vehicles. We also sell reusable used car spare parts in Vijayawada.">
+  <meta name="description" content="AK MOTORDEALZ - Dealers in Car Scraping & Spare Hub at Plot No: 108, Block: C-04, Road No. 5, New Auto Nagar, Kanuru, Vijayawada. Call 9908060986 or 7569228677.">
 
-  <title>AK MOTORDEALZ | Buy • Recycle • Reuse</title>
+  <title>AK MOTORDEALZ | Car Scraping &amp; Spare Hub</title>
 
   <!-- GOOGLE FONTS -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -19,29 +18,37 @@
 
 <body>
 
-  <!-- LOADER -->
+  <!-- SCROLL PROGRESS BAR -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- 3D SHUTTER PRELOADER -->
   <div class="loader" id="loader">
-    <div class="loader-logo">AK<span> MOTORDEALZ</span></div>
-    <div class="loader-line"></div>
+    <div class="loader-door loader-door-left" aria-hidden="true"></div>
+    <div class="loader-door loader-door-right" aria-hidden="true"></div>
+    <div class="loader-center">
+      <div class="loader-3d-prism" aria-hidden="true">
+        <div class="loader-logo-card">
+          <img src="assets/logo.png" alt="AK MOTORDEALZ - Car Scraping &amp; Spare Hub">
+        </div>
+      </div>
+      <p class="loader-subtitle">DEALERS IN CAR SCRAPING &bull; VIJAYAWADA</p>
+      <div class="loader-line"></div>
+    </div>
   </div>
 
   <!-- NAVIGATION -->
-  <header class="header">
+  <header class="header" id="header">
     <nav class="navbar container">
 
-      <a href="#home" class="logo">
-        <span class="logo-icon">AK</span>
-        <span class="logo-text">
-          MOTORDEALZ
-          <small>BUY • RECYCLE • REUSE</small>
-        </span>
+      <a href="#home" class="logo" aria-label="AK MOTORDEALZ Home">
+        <img src="assets/logo-wide.png" alt="AK MOTORDEALZ - Car Scraping &amp; Spare Hub" class="nav-logo-img">
       </a>
 
       <button class="menu-toggle" id="menuToggle"
         aria-label="Open menu" aria-expanded="false">☰</button>
 
       <ul class="nav-links" id="navLinks">
-        <li><a href="#home">Home</a></li>
+        <li><a href="#home" class="active">Home</a></li>
         <li><a href="#about">About Us</a></li>
         <li><a href="#services">Services</a></li>
         <li><a href="#parts">Spare Parts</a></li>
@@ -54,80 +61,199 @@
 
   <main>
 
-    <!-- HERO SECTION -->
+    <!-- 3D HERO SECTION -->
     <section class="hero" id="home">
 
-      <div class="hero-overlay"></div>
+      <div class="hero-grid-3d" aria-hidden="true"></div>
+      <canvas class="hero-canvas" id="heroCanvas" aria-hidden="true"></canvas>
+      <div class="hero-overlay" aria-hidden="true"></div>
+      <div class="hero-glow hero-glow-1" aria-hidden="true"></div>
+      <div class="hero-glow hero-glow-2" aria-hidden="true"></div>
 
-      <div class="container hero-content">
+      <div class="container hero-layout">
 
-        <div class="hero-tag">
-          <span class="live-dot"></span>
-          YOUR TRUSTED AUTOMOTIVE RECYCLING PARTNER
-        </div>
+        <div class="hero-content">
 
-        <h1>
-          YOUR OLD CAR.<br>
-          <span>OUR NEXT MISSION.</span>
-        </h1>
-
-        <p>
-          We buy accident cars, old cars, unused vehicles
-          and life-expired cars. Reuse valuable parts.
-          Recycle the rest. Give every vehicle a new purpose.
-        </p>
-
-        <div class="hero-buttons">
-          <a href="#contact" class="btn btn-primary">
-            SELL YOUR CAR ↗
-          </a>
-
-          <a href="#parts" class="btn btn-outline">
-            EXPLORE SPARE PARTS
-          </a>
-        </div>
-
-        <div class="hero-details">
-
-          <div>
-            <strong>01</strong>
-            <span>FAIR OFFERS</span>
+          <div class="hero-tag hero-stagger" style="--delay: 0.08s">
+            <span class="live-dot"></span>
+            DEALERS IN CAR SCRAPING &bull; KANURU, VIJAYAWADA
           </div>
 
-          <div>
-            <strong>02</strong>
-            <span>USED PARTS</span>
+          <h1 class="hero-stagger" style="--delay: 0.18s">
+            YOUR OLD CAR.<br>
+            <span class="gradient-text">OUR NEXT MISSION.</span>
+          </h1>
+
+          <p class="hero-stagger" style="--delay: 0.28s">
+            <strong>AK MOTORDEALZ</strong> — Your trusted <em>Car Scraping &amp; Spare Hub</em>.
+            We buy accident cars, old cars, unused vehicles and life-expired cars.
+            Reuse valuable genuine parts and recycle the rest responsibly.
+          </p>
+
+          <div class="hero-buttons hero-stagger" style="--delay: 0.38s">
+            <a href="#contact" class="btn btn-primary btn-shine" data-service="Sell Old / Unused Car">
+              SELL YOUR CAR ↗
+            </a>
+
+            <a href="#parts" class="btn btn-outline">
+              EXPLORE SPARE PARTS
+            </a>
           </div>
 
-          <div>
-            <strong>03</strong>
-            <span>RECYCLE & REUSE</span>
+          <div class="hero-contact-pills hero-stagger" style="--delay: 0.48s">
+            <a href="tel:+919908060986" class="hero-phone-pill">
+              <span class="pill-icon">☎</span>
+              <span>99080 60986</span>
+            </a>
+            <a href="tel:+917569228677" class="hero-phone-pill">
+              <span class="pill-icon">☎</span>
+              <span>75692 28677</span>
+            </a>
           </div>
 
+          <div class="hero-details hero-stagger" style="--delay: 0.58s">
+
+            <div class="hero-stat">
+              <strong>01</strong>
+              <span>FAIR OFFERS</span>
+            </div>
+
+            <div class="hero-stat">
+              <strong>02</strong>
+              <span>SPARE HUB</span>
+            </div>
+
+            <div class="hero-stat">
+              <strong>03</strong>
+              <span>CAR SCRAPING</span>
+            </div>
+
+          </div>
         </div>
+
+        <!-- 3D GYROSCOPIC LOGO HOLOGRAM -->
+        <div class="hero-3d-stage hero-stagger" style="--delay: 0.3s">
+          <div class="hero-gyro hero-gyro-1" aria-hidden="true"></div>
+          <div class="hero-gyro hero-gyro-2" aria-hidden="true"></div>
+          <div class="hero-gyro hero-gyro-3" aria-hidden="true"></div>
+
+          <div class="hero-3d-card" id="hero3dCard" data-tilt data-tilt-max="16">
+            <div class="tilt-glare"></div>
+
+            <div class="hero-card-plate">
+              <div class="plate-streak" aria-hidden="true"></div>
+              <div class="corner-bracket cb-tl" aria-hidden="true"></div>
+              <div class="corner-bracket cb-tr" aria-hidden="true"></div>
+              <div class="corner-bracket cb-bl" aria-hidden="true"></div>
+              <div class="corner-bracket cb-br" aria-hidden="true"></div>
+
+              <div class="hero-3d-chip-top">
+                <span class="chip-pulse"></span>
+                DEALERS IN CAR SCRAPING
+              </div>
+
+              <div class="hero-3d-logo-stage">
+                <img src="assets/logo.png" alt="AK MOTORDEALZ - Car Scraping &amp; Spare Hub">
+              </div>
+
+              <div class="hero-3d-metrics">
+                <div>
+                  <strong>SCRAPING</strong>
+                  <span>ALL CAR MODELS</span>
+                </div>
+                <div>
+                  <strong>SPARES</strong>
+                  <span>REUSABLE PARTS</span>
+                </div>
+                <div>
+                  <strong>RECYCLE</strong>
+                  <span>METALS &amp; BODY</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="hero-3d-float hero-3d-address-card">
+              <small>PLOT NO: 108 &bull; BLOCK: C-04 &bull; ROAD NO. 5</small>
+              <strong>New Auto Nagar, Kanuru, Vijayawada</strong>
+              <span>☎ 99080 60986 &bull; 75692 28677</span>
+            </div>
+          </div>
+        </div>
+
       </div>
 
-      <div class="hero-scroll">SCROLL TO EXPLORE ↓</div>
+      <a href="#about" class="hero-scroll" aria-label="Scroll to About section">
+        SCROLL TO EXPLORE <span class="scroll-arrow">↓</span>
+      </a>
 
     </section>
 
-    <!-- BUSINESS INTRO -->
+    <!-- ANIMATED MARQUEE STRIP -->
+    <div class="marquee-bar" aria-label="AK MOTORDEALZ highlights">
+      <div class="marquee-track">
+        <div class="marquee-group">
+          <span>AK MOTORDEALZ</span>
+          <span class="marquee-dot">◆</span>
+          <span>DEALERS IN CAR SCRAPING</span>
+          <span class="marquee-dot">◆</span>
+          <span>CAR SCRAPING &amp; SPARE HUB</span>
+          <span class="marquee-dot">◆</span>
+          <span>PLOT NO: 108, BLOCK: C-04, ROAD NO. 5</span>
+          <span class="marquee-dot">◆</span>
+          <span>NEW AUTO NAGAR, KANURU, VIJAYAWADA</span>
+          <span class="marquee-dot">◆</span>
+          <span>9908060986 &bull; 7569228677</span>
+          <span class="marquee-dot">◆</span>
+        </div>
+        <div class="marquee-group" aria-hidden="true">
+          <span>AK MOTORDEALZ</span>
+          <span class="marquee-dot">◆</span>
+          <span>DEALERS IN CAR SCRAPING</span>
+          <span class="marquee-dot">◆</span>
+          <span>CAR SCRAPING &amp; SPARE HUB</span>
+          <span class="marquee-dot">◆</span>
+          <span>PLOT NO: 108, BLOCK: C-04, ROAD NO. 5</span>
+          <span class="marquee-dot">◆</span>
+          <span>NEW AUTO NAGAR, KANURU, VIJAYAWADA</span>
+          <span class="marquee-dot">◆</span>
+          <span>9908060986 &bull; 7569228677</span>
+          <span class="marquee-dot">◆</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- BUSINESS INTRO WITH 3D DISMANTLING & SCRAP PHOTO STACK -->
     <section class="section about" id="about">
 
       <div class="container about-grid">
 
-        <div class="about-image reveal">
-          <img
-            src="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=1100&q=85"
-            alt="Automotive engine and mechanical components">
+        <div class="about-image reveal reveal-left">
+          <div class="about-3d-stack" data-tilt data-tilt-max="10">
+            <div class="tilt-glare"></div>
 
-          <div class="image-label">
-            AK MOTORDEALZ
-            <span>BUY • RECYCLE • REUSE</span>
+            <div class="about-img-wrap">
+              <img
+                src="assets/about-dismantling.jpg"
+                alt="AK MOTORDEALZ automotive dismantling and car recycling facility">
+            </div>
+
+            <div class="about-mini-scrap">
+              <img src="assets/scrap-metal.jpg" alt="Sorted recyclable automotive scrap metals">
+            </div>
+
+            <div class="about-3d-recycle-badge" aria-hidden="true">
+              <span>♻</span>
+              <small>SCRAP &amp; SPARE HUB</small>
+            </div>
+
+            <div class="image-label">
+              <img src="assets/logo-wide.png" alt="AK MOTORDEALZ" class="label-logo-img">
+              <span>PLOT NO: 108 &bull; BLOCK: C-04 &bull; ROAD NO. 5</span>
+            </div>
           </div>
         </div>
 
-        <div class="about-content reveal">
+        <div class="about-content reveal reveal-right">
 
           <span class="section-tag">WHO WE ARE</span>
 
@@ -137,7 +263,8 @@
           </h2>
 
           <p>
-            AK MOTORDEALZ purchases accident-damaged cars,
+            <strong>AK MOTORDEALZ</strong> — trusted <em>Dealers in Car Scraping</em> at
+            New Auto Nagar, Kanuru, Vijayawada — purchases accident-damaged cars,
             unused cars and life-expired vehicles.
           </p>
 
@@ -149,17 +276,17 @@
 
           <p>
             Remaining materials like iron, aluminium and
-            plastic are separated for recycling.
+            plastic are separated for responsible recycling.
           </p>
 
           <div class="about-points">
-            <div>✓ Old & unused cars</div>
-            <div>✓ Accident vehicles</div>
-            <div>✓ Reusable car parts</div>
-            <div>✓ Scrap materials</div>
+            <div><span class="point-check">✓</span> Old &amp; unused cars</div>
+            <div><span class="point-check">✓</span> Accident vehicles</div>
+            <div><span class="point-check">✓</span> Genuine spare hub</div>
+            <div><span class="point-check">✓</span> Scrap metal recycling</div>
           </div>
 
-          <a href="#contact" class="btn btn-primary">
+          <a href="#contact" class="btn btn-primary btn-shine">
             CONTACT OUR TEAM ↗
           </a>
 
@@ -167,7 +294,7 @@
       </div>
     </section>
 
-    <!-- SERVICES -->
+    <!-- SERVICES WITH CAR & SCRAP PHOTOGRAPHY -->
     <section class="section services" id="services">
 
       <div class="container">
@@ -178,28 +305,38 @@
           <p>We purchase different types of vehicles at competitive prices.</p>
         </div>
 
-        <div class="service-grid">
+        <div class="service-grid stagger-group">
 
-          <article class="service-card reveal">
-            <img
-              src="https://images.unsplash.com/photo-1489824904134-891ab64532f1?auto=format&fit=crop&w=850&q=85"
-              alt="Used vehicle">
+          <article class="service-card reveal reveal-fan-left" data-tilt data-tilt-max="11">
+            <div class="tilt-glare"></div>
+            <div class="card-img-wrap">
+              <img
+                src="assets/service-old-car.jpg"
+                alt="Old and unused cars ready for valuation">
+              <div class="scene-scanline" aria-hidden="true"></div>
+              <span class="card-img-tag">INSTANT VALUATION</span>
+            </div>
 
             <div class="card-content">
               <span class="card-number">01 / OLD CARS</span>
-              <h3>OLD & UNUSED CARS</h3>
+              <h3>OLD &amp; UNUSED CARS</h3>
               <p>
                 No longer using your car? Contact us
-                to receive a purchase offer.
+                to receive a competitive purchase offer.
               </p>
-              <a href="#contact">SELL YOUR CAR ↗</a>
+              <a href="#contact" class="service-link" data-service="Sell Old / Unused Car">SELL YOUR CAR ↗</a>
             </div>
           </article>
 
-          <article class="service-card reveal">
-            <img
-              src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=850&q=85"
-              alt="Automobile vehicle">
+          <article class="service-card reveal" data-tilt data-tilt-max="11">
+            <div class="tilt-glare"></div>
+            <div class="card-img-wrap">
+              <img
+                src="assets/service-accident-car.jpg"
+                alt="Accident damaged car inspection">
+              <div class="scene-scanline" aria-hidden="true"></div>
+              <span class="card-img-tag">ALL CONDITIONS</span>
+            </div>
 
             <div class="card-content">
               <span class="card-number">02 / ACCIDENT CARS</span>
@@ -208,14 +345,19 @@
                 We purchase damaged vehicles and
                 accident cars based on their condition.
               </p>
-              <a href="#contact">GET AN OFFER ↗</a>
+              <a href="#contact" class="service-link" data-service="Sell Accident Car">GET AN OFFER ↗</a>
             </div>
           </article>
 
-          <article class="service-card reveal">
-            <img
-              src="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=850&q=85"
-              alt="Vehicle engine components">
+          <article class="service-card reveal reveal-fan-right" data-tilt data-tilt-max="11">
+            <div class="tilt-glare"></div>
+            <div class="card-img-wrap">
+              <img
+                src="assets/service-scrap-car.jpg"
+                alt="Life-expired vehicles and car scraping yard">
+              <div class="scene-scanline" aria-hidden="true"></div>
+              <span class="card-img-tag">ECO DISMANTLING</span>
+            </div>
 
             <div class="card-content">
               <span class="card-number">03 / LIFE-EXPIRED CARS</span>
@@ -224,7 +366,7 @@
                 We buy end-of-life vehicles for
                 dismantling and material recycling.
               </p>
-              <a href="#contact">CONTACT US ↗</a>
+              <a href="#contact" class="service-link" data-service="Sell Life-Expired Car">CONTACT US ↗</a>
             </div>
           </article>
 
@@ -232,77 +374,108 @@
       </div>
     </section>
 
-    <!-- USED SPARE PARTS -->
+    <!-- USED SPARE PARTS WITH DEDICATED PART PHOTOGRAPHY -->
     <section class="section parts" id="parts">
 
       <div class="container">
 
         <div class="section-heading reveal">
-          <span class="section-tag">REUSE & SAVE</span>
+          <span class="section-tag">CAR SCRAPING &amp; SPARE HUB</span>
           <h2>USED CAR <span>SPARE PARTS</span></h2>
           <p>
             Looking for a particular car component?
-            Contact us for availability and pricing.
+            Filter by category or contact us for availability and pricing.
           </p>
         </div>
 
-        <div class="parts-grid">
+        <div class="parts-filter reveal" role="tablist" aria-label="Filter spare parts by category">
+          <button class="filter-btn active" type="button" data-filter="all">All Parts</button>
+          <button class="filter-btn" type="button" data-filter="mechanical">Mechanical</button>
+          <button class="filter-btn" type="button" data-filter="exterior">Body &amp; Glass</button>
+          <button class="filter-btn" type="button" data-filter="interior">Interior &amp; Tech</button>
+        </div>
 
-          <article class="part-card reveal">
-            <img
-              src="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=700&q=85"
-              alt="Used car engine">
-            <h3>Engines & Motors</h3>
+        <div class="parts-grid stagger-group" id="partsGrid">
+
+          <article class="part-card reveal" data-category="mechanical" data-tilt data-tilt-max="12">
+            <div class="tilt-glare"></div>
+            <div class="part-img-wrap">
+              <img
+                src="assets/part-engine.jpg"
+                alt="Used car engine and mechanical motor">
+              <span class="part-badge">MECHANICAL</span>
+            </div>
+            <h3>Engines &amp; Motors</h3>
             <button class="part-btn" data-part="Engine / Motor">
               ENQUIRE ↗
             </button>
           </article>
 
-          <article class="part-card reveal">
-            <img
-              src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=700&q=85"
-              alt="Car body and exterior">
-            <h3>Doors & Body Parts</h3>
+          <article class="part-card reveal" data-category="exterior" data-tilt data-tilt-max="12">
+            <div class="tilt-glare"></div>
+            <div class="part-img-wrap">
+              <img
+                src="assets/part-body-doors.jpg"
+                alt="Used car doors and body panels">
+              <span class="part-badge">EXTERIOR</span>
+            </div>
+            <h3>Doors &amp; Body Parts</h3>
             <button class="part-btn" data-part="Doors / Body Parts">
               ENQUIRE ↗
             </button>
           </article>
 
-          <article class="part-card reveal">
-            <img
-              src="https://images.unsplash.com/photo-1503736334956-4c8f8e92946d?auto=format&fit=crop&w=700&q=85"
-              alt="Car interior">
-            <h3>Seats & Interiors</h3>
+          <article class="part-card reveal" data-category="interior" data-tilt data-tilt-max="12">
+            <div class="tilt-glare"></div>
+            <div class="part-img-wrap">
+              <img
+                src="assets/part-interior-tech.jpg"
+                alt="Used car seats and interior components">
+              <span class="part-badge">INTERIOR</span>
+            </div>
+            <h3>Seats &amp; Interiors</h3>
             <button class="part-btn" data-part="Seats / Interiors">
               ENQUIRE ↗
             </button>
           </article>
 
-          <article class="part-card reveal">
-            <img
-              src="https://images.unsplash.com/photo-1493238792000-8113da705763?auto=format&fit=crop&w=700&q=85"
-              alt="Car exterior parts">
-            <h3>Glass & Windows</h3>
+          <article class="part-card reveal" data-category="exterior" data-tilt data-tilt-max="12">
+            <div class="tilt-glare"></div>
+            <div class="part-img-wrap">
+              <img
+                src="assets/part-glass.jpg"
+                alt="Automotive windshields and window glass">
+              <span class="part-badge">EXTERIOR</span>
+            </div>
+            <h3>Glass &amp; Windows</h3>
             <button class="part-btn" data-part="Glass / Windows">
               ENQUIRE ↗
             </button>
           </article>
 
-          <article class="part-card reveal">
-            <img
-              src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=700&q=85"
-              alt="Car accessories">
-            <h3>Screens & Steering</h3>
+          <article class="part-card reveal" data-category="interior" data-tilt data-tilt-max="12">
+            <div class="tilt-glare"></div>
+            <div class="part-img-wrap">
+              <img
+                src="assets/part-steering-screens.jpg"
+                alt="Car infotainment screens and steering wheels">
+              <span class="part-badge">ELECTRONICS</span>
+            </div>
+            <h3>Screens &amp; Steering</h3>
             <button class="part-btn" data-part="Screens / Steering">
               ENQUIRE ↗
             </button>
           </article>
 
-          <article class="part-card reveal">
-            <img
-              src="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=700&q=85"
-              alt="Car mechanical components">
-            <h3>Sensors & Cameras</h3>
+          <article class="part-card reveal" data-category="mechanical" data-tilt data-tilt-max="12">
+            <div class="tilt-glare"></div>
+            <div class="part-img-wrap">
+              <img
+                src="assets/part-sensors.jpg"
+                alt="Automotive sensors, backup cameras and wiring">
+              <span class="part-badge">TECH &amp; SENSORS</span>
+            </div>
+            <h3>Sensors &amp; Cameras</h3>
             <button class="part-btn" data-part="Sensors / Cameras">
               ENQUIRE ↗
             </button>
@@ -312,20 +485,32 @@
 
         <div class="parts-footer reveal">
           <p>Need another spare part? We also handle other components.</p>
-          <a href="#contact" class="btn btn-primary">ASK FOR A PART ↗</a>
+          <a href="#contact" class="btn btn-primary btn-shine" data-service="Buy Used Spare Parts">ASK FOR A PART ↗</a>
         </div>
 
       </div>
     </section>
 
-    <!-- SCRAP RECYCLING -->
+    <!-- SCRAP RECYCLING WITH 3D CUBE, SCRAP PREVIEW & 3D FLIP CARDS -->
     <section class="section recycling" id="recycling">
 
       <div class="container recycling-grid">
 
-        <div class="recycling-content reveal">
+        <div class="recycling-content reveal reveal-left">
 
-          <span class="section-tag">SUSTAINABLE FUTURE</span>
+          <div class="recycling-cube-row">
+            <div class="cube-scene" aria-hidden="true">
+              <div class="cube-3d">
+                <div class="cube-face cube-front">♻</div>
+                <div class="cube-face cube-back">AK</div>
+                <div class="cube-face cube-right">IRON</div>
+                <div class="cube-face cube-left">ALU</div>
+                <div class="cube-face cube-top">HUB</div>
+                <div class="cube-face cube-bottom">ECO</div>
+              </div>
+            </div>
+            <span class="section-tag">SUSTAINABLE FUTURE</span>
+          </div>
 
           <h2>
             RECYCLE TODAY.<br>
@@ -336,39 +521,87 @@
             After removing useful car components,
             we separate recyclable materials.
             Scrap materials are sold according to
-            prevailing market rates.
+            prevailing market rates. Hover or tap a card to flip!
           </p>
 
-          <a href="#contact" class="btn btn-primary">
+          <div class="scrap-preview-card" data-tilt data-tilt-max="8">
+            <img src="assets/scrap-metal.jpg" alt="Sorted automotive aluminium, iron, copper and plastic scrap">
+            <div class="scrap-preview-caption">
+              <strong>SORTED AUTO SCRAP</strong>
+              <span>Iron &bull; Aluminium &bull; Plastics &bull; Copper</span>
+            </div>
+          </div>
+
+          <a href="#contact" class="btn btn-primary btn-shine" data-service="Buy Scrap Materials">
             MAKE AN ENQUIRY ↗
           </a>
 
         </div>
 
-        <div class="material-grid reveal">
+        <div class="material-grid stagger-group reveal reveal-right">
 
-          <div class="material-box">
-            <span>♻</span>
-            <h3>IRON</h3>
-            <p>Recyclable metal</p>
+          <div class="material-flip reveal">
+            <div class="material-flip-inner">
+              <div class="material-face material-front">
+                <span class="mat-icon">♻</span>
+                <h3>IRON</h3>
+                <p>Recyclable metal</p>
+                <small class="flip-hint">Hover / Tap ↻</small>
+              </div>
+              <div class="material-face material-back">
+                <h3>IRON SCRAP</h3>
+                <p>Sorted structural steel &amp; iron chassis metal at market rates.</p>
+                <a href="#contact" class="flip-cta" data-service="Buy Scrap Materials">ENQUIRE ↗</a>
+              </div>
+            </div>
           </div>
 
-          <div class="material-box">
-            <span>◆</span>
-            <h3>ALUMINIUM</h3>
-            <p>Reusable material</p>
+          <div class="material-flip reveal">
+            <div class="material-flip-inner">
+              <div class="material-face material-front">
+                <span class="mat-icon">◆</span>
+                <h3>ALUMINIUM</h3>
+                <p>Reusable material</p>
+                <small class="flip-hint">Hover / Tap ↻</small>
+              </div>
+              <div class="material-face material-back">
+                <h3>ALUMINIUM</h3>
+                <p>Alloy wheels, engine blocks &amp; lightweight metal recovery.</p>
+                <a href="#contact" class="flip-cta" data-service="Buy Scrap Materials">ENQUIRE ↗</a>
+              </div>
+            </div>
           </div>
 
-          <div class="material-box">
-            <span>◈</span>
-            <h3>PLASTIC</h3>
-            <p>Separated for recycling</p>
+          <div class="material-flip reveal">
+            <div class="material-flip-inner">
+              <div class="material-face material-front">
+                <span class="mat-icon">◈</span>
+                <h3>PLASTIC</h3>
+                <p>Separated for recycling</p>
+                <small class="flip-hint">Hover / Tap ↻</small>
+              </div>
+              <div class="material-face material-back">
+                <h3>AUTO PLASTICS</h3>
+                <p>Bumpers, trims &amp; polymer components sorted cleanly.</p>
+                <a href="#contact" class="flip-cta" data-service="Buy Scrap Materials">ENQUIRE ↗</a>
+              </div>
+            </div>
           </div>
 
-          <div class="material-box">
-            <span>✓</span>
-            <h3>OTHER SCRAP</h3>
-            <p>Recyclable materials</p>
+          <div class="material-flip reveal">
+            <div class="material-flip-inner">
+              <div class="material-face material-front">
+                <span class="mat-icon">✓</span>
+                <h3>OTHER SCRAP</h3>
+                <p>Recyclable materials</p>
+                <small class="flip-hint">Hover / Tap ↻</small>
+              </div>
+              <div class="material-face material-back">
+                <h3>MIXED SCRAP</h3>
+                <p>Copper wiring, radiators &amp; other recoverable auto scrap.</p>
+                <a href="#contact" class="flip-cta" data-service="Buy Scrap Materials">ENQUIRE ↗</a>
+              </div>
+            </div>
           </div>
 
         </div>
@@ -378,7 +611,8 @@
     <!-- COMPLETE CAR BODY -->
     <section class="section body-sale">
 
-      <div class="container body-sale-inner reveal">
+      <div class="container body-sale-inner reveal reveal-scale" data-tilt data-tilt-max="6">
+        <div class="tilt-glare"></div>
 
         <div>
           <span class="section-tag">SPECIAL ENQUIRIES</span>
@@ -395,7 +629,7 @@
           </p>
         </div>
 
-        <a href="#contact" class="btn btn-primary">
+        <a href="#contact" class="btn btn-primary btn-shine" data-service="Buy Complete Car Body">
           ENQUIRE NOW ↗
         </a>
 
@@ -412,33 +646,76 @@
           <h2>A BETTER WAY TO <span>RECYCLE</span></h2>
         </div>
 
-        <div class="why-grid">
+        <div class="why-grid stagger-group">
 
-          <div class="why-card reveal">
-            <span>₹</span>
+          <div class="why-card reveal" data-tilt data-tilt-max="12">
+            <div class="tilt-glare"></div>
+            <span class="why-icon">₹</span>
             <h3>Competitive Offers</h3>
             <p>Offers based on vehicle condition and market value.</p>
           </div>
 
-          <div class="why-card reveal">
-            <span>♻</span>
-            <h3>Reuse & Recycle</h3>
+          <div class="why-card reveal" data-tilt data-tilt-max="12">
+            <div class="tilt-glare"></div>
+            <span class="why-icon">♻</span>
+            <h3>Reuse &amp; Recycle</h3>
             <p>Useful components are separated for reuse.</p>
           </div>
 
-          <div class="why-card reveal">
-            <span>✓</span>
+          <div class="why-card reveal" data-tilt data-tilt-max="12">
+            <div class="tilt-glare"></div>
+            <span class="why-icon">✓</span>
             <h3>Transparent Deals</h3>
             <p>Clear communication during the enquiry process.</p>
           </div>
 
-          <div class="why-card reveal">
-            <span>☎</span>
+          <div class="why-card reveal" data-tilt data-tilt-max="12">
+            <div class="tilt-glare"></div>
+            <span class="why-icon">☎</span>
             <h3>Easy Enquiry</h3>
-            <p>Reach us directly by phone or WhatsApp.</p>
+            <p>Reach us directly on 9908060986 or 7569228677.</p>
           </div>
 
         </div>
+      </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section class="section process" id="process">
+
+      <div class="container">
+
+        <div class="section-heading reveal">
+          <span class="section-tag">SIMPLE WORKFLOW</span>
+          <h2>HOW IT <span>WORKS</span></h2>
+          <p>Three straightforward steps from enquiry to completion.</p>
+        </div>
+
+        <div class="process-grid stagger-group">
+
+          <div class="process-step reveal" data-tilt data-tilt-max="10">
+            <div class="tilt-glare"></div>
+            <div class="step-badge">01</div>
+            <h3>Share Your Details</h3>
+            <p>Send your vehicle model, condition, or spare part requirement via form or WhatsApp.</p>
+          </div>
+
+          <div class="process-step reveal" data-tilt data-tilt-max="10">
+            <div class="tilt-glare"></div>
+            <div class="step-badge">02</div>
+            <h3>Condition Evaluation</h3>
+            <p>Our team checks vehicle condition or part availability and shares a fair quote.</p>
+          </div>
+
+          <div class="process-step reveal" data-tilt data-tilt-max="10">
+            <div class="tilt-glare"></div>
+            <div class="step-badge">03</div>
+            <h3>Smooth Closure</h3>
+            <p>Finalize the deal at Plot No: 108, Block: C-04, Road No. 5, New Auto Nagar, Kanuru.</p>
+          </div>
+
+        </div>
+
       </div>
     </section>
 
@@ -456,41 +733,54 @@
         <div class="contact-grid">
 
           <!-- CONTACT DETAILS -->
-          <div class="contact-info reveal">
+          <div class="contact-info reveal reveal-left" data-tilt data-tilt-max="6">
+            <div class="tilt-glare"></div>
 
             <span class="section-tag">CONTACT DETAILS</span>
 
             <h3>LET'S TALK ABOUT YOUR REQUIREMENT.</h3>
 
-            <p>Our team is ready to receive your enquiry.</p>
+            <p>AK MOTORDEALZ &mdash; Dealers in Car Scraping. Visit our yard or call us directly.</p>
 
-            <a href="tel:+919515958686" class="contact-item">
+            <div class="contact-item contact-phones">
               <span>☎</span>
               <div>
-                <small>CALL US</small>
-                <strong>9515958686</strong>
+                <small>CALL US DIRECTLY</small>
+                <div class="phone-stack">
+                  <a href="tel:+919908060986" class="phone-link"><strong>+91 99080 60986</strong></a>
+                  <a href="tel:+917569228677" class="phone-link"><strong>+91 75692 28677</strong></a>
+                </div>
               </div>
-            </a>
+            </div>
 
             <div class="contact-item">
               <span>⌖</span>
               <div>
-                <small>OUR LOCATION</small>
-                <strong>New Autonagar, Vijayawada</strong>
+                <small>YARD ADDRESS</small>
+                <strong>Plot No: 108, Block: C-04, Road No. 5,<br>New Auto Nagar, Kanuru, Vijayawada</strong>
+                <button type="button" class="copy-addr-btn" id="copyAddrBtn">Copy Address</button>
               </div>
             </div>
 
-            <a href="https://wa.me/919515958686"
-               target="_blank"
-               rel="noopener"
-               class="btn btn-whatsapp">
-              CHAT ON WHATSAPP ↗
-            </a>
+            <div class="whatsapp-btn-row">
+              <a href="https://wa.me/919908060986"
+                 target="_blank"
+                 rel="noopener"
+                 class="btn btn-whatsapp btn-shine">
+                WHATSAPP 9908060986 ↗
+              </a>
+              <a href="https://wa.me/917569228677"
+                 target="_blank"
+                 rel="noopener"
+                 class="btn btn-whatsapp-alt btn-shine">
+                WHATSAPP 7569228677 ↗
+              </a>
+            </div>
 
           </div>
 
           <!-- FORM -->
-          <form class="contact-form reveal" id="contactForm">
+          <form class="contact-form reveal reveal-right" id="contactForm">
 
             <h3>SUBMIT YOUR ENQUIRY</h3>
 
@@ -503,10 +793,13 @@
               </div>
 
               <div class="form-group">
-                <label for="phone">Mobile Number *</label>
+                <label for="phone">
+                  Mobile Number *
+                  <span class="phone-hint" id="phoneHint">0/10</span>
+                </label>
                 <input id="phone" name="phone"
                   type="tel" placeholder="10-digit mobile number"
-                  pattern="[0-9]{10}" maxlength="10" required>
+                  pattern="[0-9]{10}" maxlength="10" inputmode="numeric" required>
               </div>
 
             </div>
@@ -539,7 +832,7 @@
                 required></textarea>
             </div>
 
-            <button class="btn btn-primary submit-btn" type="submit">
+            <button class="btn btn-primary btn-shine submit-btn" type="submit">
               SEND ENQUIRY ON WHATSAPP ↗
             </button>
 
@@ -560,21 +853,19 @@
 
     <div class="container footer-content">
 
-      <a href="#home" class="logo footer-logo">
-        <span class="logo-icon">AK</span>
-        <span class="logo-text">
-          MOTORDEALZ
-          <small>BUY • RECYCLE • REUSE</small>
-        </span>
+      <a href="#home" class="footer-logo-wrap" aria-label="AK MOTORDEALZ Home">
+        <img src="assets/logo-wide.png" alt="AK MOTORDEALZ - Car Scraping &amp; Spare Hub" class="footer-logo-img">
       </a>
 
-      <p>Giving old cars a new purpose.</p>
+      <p class="footer-tagline">Dealers in Car Scraping &bull; Car Scraping &amp; Spare Hub</p>
 
       <div class="footer-links">
         <a href="#home">Home</a>
         <a href="#about">About</a>
         <a href="#services">Services</a>
         <a href="#parts">Spare Parts</a>
+        <a href="#recycling">Recycling</a>
+        <a href="#process">How It Works</a>
         <a href="#contact">Contact</a>
       </div>
 
@@ -583,18 +874,36 @@
       </p>
 
       <p class="footer-location">
-        New Autonagar, Vijayawada | 9515958686
+        Plot No: 108, Block: C-04, Road No. 5, New Auto Nagar, Kanuru, Vijayawada
+      </p>
+      <p class="footer-phones">
+        <a href="tel:+919908060986">9908060986</a> &bull;
+        <a href="tel:+917569228677">7569228677</a>
       </p>
 
     </div>
   </footer>
 
+  <!-- BACK TO TOP BUTTON WITH SVG PROGRESS RING -->
+  <button class="back-to-top" id="backToTop" type="button" aria-label="Back to top">
+    <svg class="top-ring-svg" viewBox="0 0 48 48" aria-hidden="true">
+      <circle class="top-ring-bg" cx="24" cy="24" r="21"></circle>
+      <circle class="top-ring-fill" id="topRingFill" cx="24" cy="24" r="21"></circle>
+    </svg>
+    <span class="top-arrow">↑</span>
+  </button>
+
+  <!-- TOAST NOTIFICATION -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
   <!-- FLOATING WHATSAPP ICON -->
   <a class="whatsapp-float"
-     href="https://wa.me/919515958686"
+     href="https://wa.me/919908060986"
      target="_blank"
      rel="noopener"
      aria-label="Chat with AK MOTORDEALZ on WhatsApp">
+
+    <span class="whatsapp-tooltip" aria-hidden="true">WhatsApp: 9908060986</span>
 
     <svg viewBox="0 0 32 32" aria-hidden="true">
       <path d="M16 .5A15.4 15.4 0 0 0 2.8 23.8L.7 31.5l7.9-2.1A15.5 15.5 0 1 0 16 .5Zm0 28.1a12.6 12.6 0 0 1-6.4-1.7l-.5-.3-4.7 1.2 1.3-4.6-.3-.5A12.5 12.5 0 1 1 16 28.6Zm6.9-9.4c-.4-.2-2.2-1.1-2.5-1.2-.4-.1-.6-.2-.9.2-.3.4-1 1.2-1.2 1.4-.2.2-.4.3-.8.1-.4-.2-1.6-.6-3.1-2-1.1-1-1.8-2.2-2-2.6-.2-.4 0-.6.2-.8l.6-.7c.2-.2.3-.4.4-.6.1-.3 0-.5 0-.7-.1-.2-.9-2.1-1.2-2.8-.3-.7-.6-.6-.9-.6h-.8c-.3 0-.7.1-1 .5-.4.4-1.3 1.3-1.3 3.2s1.4 3.7 1.6 4c.2.3 2.7 4.1 6.5 5.7 2.4 1 3.3 1.1 4.5.9.7-.1 2.2-.9 2.5-1.8.3-.9.3-1.7.2-1.8-.1-.2-.3-.3-.7-.5Z"/>
