@@ -1,5 +1,5 @@
 /* ==================================
-   AK MOTORDEALZ - 3D KINETIC JS
+   AK MOTORDEALZ - WEBSITE JAVASCRIPT
    ================================== */
 
 // BUSINESS WHATSAPP & ADDRESS DETAILS
@@ -9,7 +9,7 @@ const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)
 const hasFinePointer = window.matchMedia("(pointer: fine)");
 
 
-// 3D SHUTTER PAGE LOADER
+// PAGE LOADER
 const loader = document.getElementById("loader");
 
 function hideLoader() {
@@ -19,11 +19,11 @@ function hideLoader() {
 }
 
 window.addEventListener("load", () => {
-  setTimeout(hideLoader, 650);
+  setTimeout(hideLoader, 450);
 });
 
 // Failsafe in case external fonts delay window load
-setTimeout(hideLoader, 2400);
+setTimeout(hideLoader, 2000);
 
 
 // TOAST NOTIFICATION
@@ -43,124 +43,12 @@ function showToast(message) {
 }
 
 
-// INTERACTIVE 3D Z-DEPTH TUNNEL CANVAS
-function initHeroCanvas() {
-  const canvas = document.getElementById("heroCanvas");
-  const hero = document.getElementById("home");
-  if (!canvas || !hero || prefersReducedMotion.matches) return;
-
-  const ctx = canvas.getContext("2d");
-  if (!ctx) return;
-
-  let width = 0;
-  let height = 0;
-  let steerX = 0;
-  let steerY = 0;
-  let targetSteerX = 0;
-  let targetSteerY = 0;
-  let rafId = null;
-
-  const starCount = 75;
-  const maxDepth = 900;
-
-  function createParticle(randomZ = true) {
-    return {
-      x: (Math.random() - 0.5) * 1600,
-      y: (Math.random() - 0.5) * 1000,
-      z: randomZ ? Math.random() * maxDepth + 40 : maxDepth,
-      pz: maxDepth
-    };
-  }
-
-  const stars = Array.from({ length: starCount }, () => createParticle(true));
-
-  function resize() {
-    width = canvas.width = hero.offsetWidth;
-    height = canvas.height = hero.offsetHeight;
-  }
-
-  resize();
-  window.addEventListener("resize", resize);
-
-  hero.addEventListener("mousemove", (e) => {
-    const rect = hero.getBoundingClientRect();
-    targetSteerX = ((e.clientX - rect.left) / rect.width - 0.5) * 180;
-    targetSteerY = ((e.clientY - rect.top) / rect.height - 0.5) * 120;
-  }, { passive: true });
-
-  function render() {
-    ctx.clearRect(0, 0, width, height);
-
-    steerX += (targetSteerX - steerX) * 0.06;
-    steerY += (targetSteerY - steerY) * 0.06;
-
-    const cx = width * 0.52 + steerX;
-    const cy = height * 0.48 + steerY;
-    const focal = 340;
-
-    for (let i = 0; i < stars.length; i++) {
-      const s = stars[i];
-      s.pz = s.z;
-      s.z -= 4.2;
-
-      if (s.z <= 12) {
-        stars[i] = createParticle(false);
-        continue;
-      }
-
-      const sx = cx + (s.x / s.z) * focal;
-      const sy = cy + (s.y / s.z) * focal;
-      const px = cx + (s.x / s.pz) * focal;
-      const py = cy + (s.y / s.pz) * focal;
-
-      if (sx < -40 || sx > width + 40 || sy < -40 || sy > height + 40) {
-        stars[i] = createParticle(false);
-        continue;
-      }
-
-      const depthFactor = 1 - s.z / maxDepth;
-      const alpha = Math.min(0.85, depthFactor * 0.95);
-      const radius = Math.max(0.8, depthFactor * 2.8);
-
-      ctx.beginPath();
-      ctx.moveTo(px, py);
-      ctx.lineTo(sx, sy);
-      ctx.strokeStyle = `rgba(0, 183, 255, ${(alpha * 0.55).toFixed(2)})`;
-      ctx.lineWidth = radius * 0.85;
-      ctx.stroke();
-
-      ctx.beginPath();
-      ctx.arc(sx, sy, radius, 0, Math.PI * 2);
-      ctx.fillStyle = `rgba(76, 224, 255, ${alpha.toFixed(2)})`;
-      ctx.fill();
-    }
-
-    rafId = window.requestAnimationFrame(render);
-  }
-
-  const heroVisibility = new IntersectionObserver((entries) => {
-    entries.forEach(entry => {
-      if (entry.isIntersecting && !rafId) {
-        rafId = window.requestAnimationFrame(render);
-      } else if (!entry.isIntersecting && rafId) {
-        window.cancelAnimationFrame(rafId);
-        rafId = null;
-      }
-    });
-  }, { threshold: 0.05 });
-
-  heroVisibility.observe(hero);
-}
-
-initHeroCanvas();
-
-
-// INTERACTIVE 3D TILT & SPECULAR GLARE
+// SUBTLE 3D CARD TILT & GLARE
 function init3DTilt() {
   if (!hasFinePointer.matches || prefersReducedMotion.matches) return;
 
   document.querySelectorAll("[data-tilt]").forEach(el => {
-    const maxTilt = parseFloat(el.dataset.tiltMax) || 10;
+    const maxTilt = parseFloat(el.dataset.tiltMax) || 6;
 
     el.addEventListener("mousemove", (e) => {
       const rect = el.getBoundingClientRect();
@@ -172,16 +60,16 @@ function init3DTilt() {
       const rotateY = (px - 0.5) * (maxTilt * 2);
       const rotateX = (0.5 - py) * (maxTilt * 2);
 
-      el.style.transition = "transform 0.08s ease-out";
+      el.style.transition = "transform 0.1s ease-out";
       el.style.transform =
-        `perspective(1000px) rotateX(${rotateX.toFixed(2)}deg) rotateY(${rotateY.toFixed(2)}deg) scale3d(1.02, 1.02, 1.02)`;
+        `perspective(1000px) rotateX(${rotateX.toFixed(2)}deg) rotateY(${rotateY.toFixed(2)}deg) scale3d(1.015, 1.015, 1.015)`;
 
       el.style.setProperty("--glare-x", (px * 100).toFixed(1) + "%");
       el.style.setProperty("--glare-y", (py * 100).toFixed(1) + "%");
     });
 
     el.addEventListener("mouseleave", () => {
-      el.style.transition = "transform 0.55s cubic-bezier(.22,1,.36,1)";
+      el.style.transition = "transform 0.5s cubic-bezier(.22,1,.36,1)";
       el.style.transform = "";
     });
   });
@@ -230,11 +118,11 @@ document.addEventListener("keydown", (event) => {
 });
 
 
-// STAGGERED 3D SCROLL REVEAL ANIMATIONS
+// STAGGERED SCROLL REVEAL ANIMATIONS
 document.querySelectorAll(".stagger-group").forEach(group => {
   const items = group.querySelectorAll(".reveal");
   items.forEach((item, index) => {
-    item.dataset.staggerDelay = `${Math.min(index * 95, 475)}ms`;
+    item.dataset.staggerDelay = `${Math.min(index * 80, 400)}ms`;
   });
 });
 
@@ -249,7 +137,7 @@ const revealObserver = new IntersectionObserver((entries) => {
       el.style.transitionDelay = delay;
       setTimeout(() => {
         el.style.transitionDelay = "0ms";
-      }, 1050);
+      }, 900);
     }
 
     el.classList.add("show");
@@ -289,7 +177,7 @@ filterButtons.forEach(btn => {
 
         if (!prefersReducedMotion.matches) {
           void card.offsetWidth;
-          card.style.animationDelay = `${visibleIndex * 70}ms`;
+          card.style.animationDelay = `${visibleIndex * 60}ms`;
           card.classList.add("part-animate-in");
         }
         visibleIndex++;
@@ -366,7 +254,7 @@ document.querySelectorAll("[data-service]").forEach(trigger => {
       contactForm.classList.add("highlight-flash");
       setTimeout(() => {
         contactForm.classList.remove("highlight-flash");
-      }, 1600);
+      }, 1500);
     }
 
     showToast("Selected: " + targetService);
@@ -425,12 +313,10 @@ contactForm.addEventListener("submit", function(event) {
 });
 
 
-// SCROLL EFFECTS: PROGRESS BAR, TOP RING, HEADER, BACK TO TOP, SCROLLSPY
+// SCROLL EFFECTS: PROGRESS BAR, HEADER, BACK TO TOP, SCROLLSPY
 const header = document.getElementById("header");
 const scrollProgress = document.getElementById("scrollProgress");
 const backToTop = document.getElementById("backToTop");
-const topRingFill = document.getElementById("topRingFill");
-const ringCircumference = 132;
 const navSectionLinks = document.querySelectorAll('.nav-links a[href^="#"]:not(.nav-contact)');
 const trackedSections = Array.from(navSectionLinks)
   .map(link => document.querySelector(link.getAttribute("href")))
@@ -445,10 +331,6 @@ function updateOnScroll() {
 
   if (scrollProgress) {
     scrollProgress.style.width = (ratio * 100).toFixed(2) + "%";
-  }
-
-  if (topRingFill) {
-    topRingFill.style.strokeDashoffset = (ringCircumference * (1 - ratio)).toFixed(1);
   }
 
   if (header) {
