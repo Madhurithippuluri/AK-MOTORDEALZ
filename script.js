@@ -313,10 +313,12 @@ contactForm.addEventListener("submit", function(event) {
 });
 
 
-// SCROLL EFFECTS: PROGRESS BAR, HEADER, BACK TO TOP, SCROLLSPY
+// SCROLL EFFECTS: PROGRESS BAR, HEADER, BACK TO TOP, PARALLAX, SCROLLSPY
 const header = document.getElementById("header");
 const scrollProgress = document.getElementById("scrollProgress");
 const backToTop = document.getElementById("backToTop");
+const heroSection = document.getElementById("home");
+const heroBg = document.querySelector(".hero-bg");
 const navSectionLinks = document.querySelectorAll('.nav-links a[href^="#"]:not(.nav-contact)');
 const trackedSections = Array.from(navSectionLinks)
   .map(link => document.querySelector(link.getAttribute("href")))
@@ -339,6 +341,12 @@ function updateOnScroll() {
 
   if (backToTop) {
     backToTop.classList.toggle("show", scrollY > 450);
+  }
+
+  if (heroBg && heroSection && !prefersReducedMotion.matches) {
+    if (scrollY <= heroSection.offsetHeight) {
+      heroBg.style.setProperty("--hero-parallax", (scrollY * 0.16).toFixed(1) + "px");
+    }
   }
 
   const probeY = scrollY + 140;

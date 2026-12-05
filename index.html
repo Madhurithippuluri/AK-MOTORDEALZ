@@ -81,7 +81,7 @@
           </p>
 
           <div class="hero-buttons hero-stagger" style="--delay: 0.3s">
-            <a href="#contact" class="btn btn-primary" data-service="Sell Old / Unused Car">
+            <a href="#contact" class="btn btn-primary btn-shine" data-service="Sell Old / Unused Car">
               SELL YOUR CAR ↗
             </a>
 
@@ -123,7 +123,7 @@
 
         <!-- CLEAN 3D PHOTO & LOGO SHOWCASE CARD -->
         <div class="hero-3d-stage hero-stagger" style="--delay: 0.24s">
-          <div class="hero-3d-card" id="hero3dCard" data-tilt data-tilt-max="6">
+          <div class="hero-3d-card" id="hero3dCard" data-tilt data-tilt-max="8">
             <div class="tilt-glare"></div>
 
             <div class="hero-card-media">
@@ -144,6 +144,10 @@
         </div>
 
       </div>
+
+      <a href="#about" class="hero-scroll" aria-label="Scroll to About section">
+        SCROLL <span class="scroll-arrow">↓</span>
+      </a>
 
     </section>
 
@@ -186,28 +190,17 @@
 
       <div class="container about-grid">
 
-        <div class="about-image reveal">
-          <div class="about-3d-stack" data-tilt data-tilt-max="5">
+        <div class="about-image reveal reveal-left">
+          <div class="about-single-card" data-tilt data-tilt-max="6">
             <div class="tilt-glare"></div>
-
-            <div class="about-img-wrap">
-              <img
-                src="assets/service-scrap-car.jpg"
-                alt="AK MOTORDEALZ car scraping and vehicle recycling yard">
-            </div>
-
-            <div class="about-mini-scrap">
-              <img src="assets/scrap-metal.jpg" alt="Sorted recyclable automotive scrap metals">
-            </div>
-
-            <div class="image-label">
-              <img src="assets/logo-wide.png" alt="AK MOTORDEALZ" class="label-logo-img">
-              <span>PLOT NO: 108 &bull; BLOCK: C-04 &bull; ROAD NO. 5</span>
-            </div>
+            <img
+              src="assets/about-dismantling.jpg"
+              alt="AK MOTORDEALZ automotive dismantling facility">
+            <span class="collage-tag">DISMANTLING YARD &bull; VIJAYAWADA</span>
           </div>
         </div>
 
-        <div class="about-content reveal">
+        <div class="about-content reveal reveal-right">
 
           <span class="section-tag">WHO WE ARE</span>
 
@@ -435,8 +428,15 @@
         </div>
 
         <div class="parts-footer reveal">
-          <p>Need another spare part? We also handle other components.</p>
-          <a href="#contact" class="btn btn-primary" data-service="Buy Used Spare Parts">ASK FOR A PART ↗</a>
+          <div class="parts-footer-text">
+            <span class="section-tag">SPECIAL ENQUIRIES</span>
+            <h3>Need Another Spare Part or a Complete Car Body?</h3>
+            <p>Looking for a specific component or a particular car model body? Share the model name and required specifications.</p>
+          </div>
+          <div class="parts-footer-actions">
+            <a href="#contact" class="btn btn-primary" data-service="Buy Used Spare Parts">ASK FOR A PART ↗</a>
+            <a href="#contact" class="btn btn-secondary-dark" data-service="Buy Complete Car Body">COMPLETE CAR BODY ↗</a>
+          </div>
         </div>
 
       </div>
@@ -447,7 +447,7 @@
 
       <div class="container recycling-grid">
 
-        <div class="recycling-content reveal">
+        <div class="recycling-content reveal reveal-left">
 
           <span class="section-tag">SUSTAINABLE FUTURE</span>
 
@@ -463,7 +463,8 @@
             prevailing market rates. Hover or tap a card to flip.
           </p>
 
-          <div class="scrap-preview-card">
+          <div class="scrap-preview-card" data-tilt data-tilt-max="6">
+            <div class="tilt-glare"></div>
             <img src="assets/scrap-metal.jpg" alt="Sorted automotive aluminium, iron, copper and plastic scrap">
             <div class="scrap-preview-caption">
               <strong>SORTED AUTO SCRAP</strong>
@@ -471,13 +472,13 @@
             </div>
           </div>
 
-          <a href="#contact" class="btn btn-primary" data-service="Buy Scrap Materials">
+          <a href="#contact" class="btn btn-primary btn-shine" data-service="Buy Scrap Materials">
             MAKE AN ENQUIRY ↗
           </a>
 
         </div>
 
-        <div class="material-grid stagger-group reveal">
+        <div class="material-grid stagger-group reveal reveal-right">
 
           <div class="material-flip reveal">
             <div class="material-flip-inner">
@@ -547,74 +548,7 @@
       </div>
     </section>
 
-    <!-- COMPLETE CAR BODY -->
-    <section class="section body-sale">
-
-      <div class="container body-sale-inner reveal">
-
-        <div>
-          <span class="section-tag">SPECIAL ENQUIRIES</span>
-
-          <h2>
-            LOOKING FOR A<br>
-            <span>COMPLETE CAR BODY?</span>
-          </h2>
-
-          <p>
-            Need a particular car model body?
-            Contact us with the model name and
-            required specifications.
-          </p>
-        </div>
-
-        <a href="#contact" class="btn btn-primary" data-service="Buy Complete Car Body">
-          ENQUIRE NOW ↗
-        </a>
-
-      </div>
-    </section>
-
-    <!-- WHY CHOOSE US -->
-    <section class="section why">
-
-      <div class="container">
-
-        <div class="section-heading reveal">
-          <span class="section-tag">WHY AK MOTORDEALZ</span>
-          <h2>A BETTER WAY TO <span>RECYCLE</span></h2>
-        </div>
-
-        <div class="why-grid stagger-group">
-
-          <div class="why-card reveal">
-            <span class="why-icon">₹</span>
-            <h3>Competitive Offers</h3>
-            <p>Offers based on vehicle condition and market value.</p>
-          </div>
-
-          <div class="why-card reveal">
-            <span class="why-icon">♻</span>
-            <h3>Reuse &amp; Recycle</h3>
-            <p>Useful components are separated for reuse.</p>
-          </div>
-
-          <div class="why-card reveal">
-            <span class="why-icon">✓</span>
-            <h3>Transparent Deals</h3>
-            <p>Clear communication during the enquiry process.</p>
-          </div>
-
-          <div class="why-card reveal">
-            <span class="why-icon">☎</span>
-            <h3>Easy Enquiry</h3>
-            <p>Reach us directly on 9908060986 or 7569228677.</p>
-          </div>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- HOW IT WORKS -->
+    <!-- HOW IT WORKS & WHY CHOOSE US -->
     <section class="section process" id="process">
 
       <div class="container">
@@ -627,24 +561,34 @@
 
         <div class="process-grid stagger-group">
 
-          <div class="process-step reveal">
+          <div class="process-step reveal" data-tilt data-tilt-max="7">
+            <div class="tilt-glare"></div>
             <div class="step-badge">01</div>
             <h3>Share Your Details</h3>
             <p>Send your vehicle model, condition, or spare part requirement via form or WhatsApp.</p>
           </div>
 
-          <div class="process-step reveal">
+          <div class="process-step reveal" data-tilt data-tilt-max="7">
+            <div class="tilt-glare"></div>
             <div class="step-badge">02</div>
             <h3>Condition Evaluation</h3>
             <p>Our team checks vehicle condition or part availability and shares a fair quote.</p>
           </div>
 
-          <div class="process-step reveal">
+          <div class="process-step reveal" data-tilt data-tilt-max="7">
+            <div class="tilt-glare"></div>
             <div class="step-badge">03</div>
             <h3>Smooth Closure</h3>
             <p>Finalize the deal at Plot No: 108, Block: C-04, Road No. 5, New Auto Nagar, Kanuru.</p>
           </div>
 
+        </div>
+
+        <div class="trust-strip reveal" aria-label="Why choose AK MOTORDEALZ">
+          <div class="trust-pill"><span>₹</span> Competitive Market Offers</div>
+          <div class="trust-pill"><span>♻</span> Responsible Reuse &amp; Recycling</div>
+          <div class="trust-pill"><span>✓</span> Transparent Deals</div>
+          <div class="trust-pill"><span>☎</span> Direct Call &amp; WhatsApp Support</div>
         </div>
 
       </div>
@@ -664,7 +608,7 @@
         <div class="contact-grid">
 
           <!-- CONTACT DETAILS -->
-          <div class="contact-info reveal">
+          <div class="contact-info reveal reveal-left">
 
             <span class="section-tag">CONTACT DETAILS</span>
 
@@ -710,7 +654,7 @@
           </div>
 
           <!-- FORM -->
-          <form class="contact-form reveal" id="contactForm">
+          <form class="contact-form reveal reveal-right" id="contactForm">
 
             <h3>SUBMIT YOUR ENQUIRY</h3>
 
