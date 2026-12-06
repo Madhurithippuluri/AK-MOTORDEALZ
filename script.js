@@ -304,7 +304,7 @@ contactForm.addEventListener("submit", function(event) {
     "Requirement: " + service + "\n" +
     "Car Model / Part: " + (carModel || "Not provided") + "\n" +
     "Message: " + message + "\n\n" +
-    "Business: AK MOTORDEALZ (Dealers in Car Scraping)\n" +
+    "Business: AK MOTORDEALZ (Dealers in Car Scrap\u0303ing)\n" +
     "Location: " + businessAddress + "\n\n" +
     "Thank you!";
 
